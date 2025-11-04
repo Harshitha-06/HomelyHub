@@ -49,29 +49,6 @@ The project follows the **MERN Stack architecture**:
 
 ---
 
-## 📁 Folder Structure
-
-HomelyHub/
-├── backend/
-│ ├── src/
-│ │ ├── controllers/
-│ │ ├── models/
-│ │ ├── routes/
-│ │ └── utils/
-│ ├── .env
-│ └── package.json
-│
-├── frontend/
-│ ├── src/
-│ ├── public/
-│ └── package.json
-│
-├── properties.json
-├── .gitignore
-└── README.md
-
----
-
 ## ⚙️ Installation and Setup
 
 Follow these steps to run the project locally 👇  
@@ -79,5 +56,88 @@ Follow these steps to run the project locally 👇
 ### 1️⃣ Clone the Repository
 ```bash
 git clone https://github.com/Harshitha-06/HomelyHub.git
+
+Got it 👍 — here’s only the clean **copy-paste section** (no extras):
+
+````markdown
+## 2️⃣ Navigate to the Project Directory
+```bash
+cd HomelyHub
+````
+
+## 3️⃣ Install Dependencies
+
+**For backend:**
+
+```bash
+cd backend
+npm install
+```
+
+**For frontend:**
+
+```bash
+cd ../frontend
+npm install
+```
+
+## 🧠 Environment Variables
+
+Create a `.env` file inside the **backend** folder and add the following:
+
+```
+PORT=8080
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_jwt_secret_key
+JWT_EXPIRES_IN=7d
+MAILTRAP_USER=your_mailtrap_username
+MAILTRAP_PASS=your_mailtrap_password
+IMAGEKIT_PUBLIC_KEY=your_imagekit_public_key
+IMAGEKIT_PRIVATE_KEY=your_imagekit_private_key
+IMAGEKIT_URL_ENDPOINT=your_imagekit_url_endpoint
+```
+
+## ▶️ Run the Project
+
+**Start the backend server:**
+
+```bash
+cd backend
+npm run dev
+```
+
+**Start the frontend development server:**
+
+```bash
+cd ../frontend
+npm run dev
+```
+
+Frontend runs on: [http://localhost:5173](http://localhost:5173)
+Backend runs on: [http://localhost:8080](http://localhost:8080)
+
+## 🌍 Deployment
+
+You can deploy the project using:
+
+* **Frontend:** Vercel or Netlify
+* **Backend:** Render or Railway
+* **Database:** MongoDB Atlas
+
+## 📸 Screenshots (Optional)
+
+Add screenshots after deployment:
+
+* Home Page
+* Property Details Page
+* Add Property Form
+* My Bookings Page
+
+## 🏁 Conclusion
+
+HomelyHub demonstrates a complete MERN Stack web application with secure authentication, property management, and real-time image handling.
+It provides a strong foundation for building scalable and interactive full-stack projects.
+
+```
 
 
