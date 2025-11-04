@@ -30,7 +30,7 @@ The project gave me hands-on experience in full-stack development using the MERN
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/<your-username>/HomelyHub.git
+   git clone https://github.com/Harshitha-06/HomelyHub.git
    cd HomelyHub
    ```
 
