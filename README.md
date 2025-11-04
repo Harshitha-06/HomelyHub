@@ -60,7 +60,7 @@ git clone https://github.com/Harshitha-06/HomelyHub.git
 Got it 👍 — here’s only the clean **copy-paste section** (no extras):
 
 ````markdown
-## 2️⃣ Navigate to the Project Directory
+**## 2️⃣ Navigate to the Project Directory**
 ```bash
 cd HomelyHub
 ````
