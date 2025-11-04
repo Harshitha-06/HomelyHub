@@ -51,3 +51,33 @@ The project follows the **MERN Stack architecture**:
 
 ## 📁 Folder Structure
 
+HomelyHub/
+├── backend/
+│ ├── src/
+│ │ ├── controllers/
+│ │ ├── models/
+│ │ ├── routes/
+│ │ └── utils/
+│ ├── .env
+│ └── package.json
+│
+├── frontend/
+│ ├── src/
+│ ├── public/
+│ └── package.json
+│
+├── properties.json
+├── .gitignore
+└── README.md
+
+---
+
+## ⚙️ Installation and Setup
+
+Follow these steps to run the project locally 👇  
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/Harshitha-06/HomelyHub.git
+
+
