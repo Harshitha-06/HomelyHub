@@ -1,9 +1,3 @@
-Perfect 👍 Harshitha!
-Here’s a **clean, professional, and simple `README.md`** — focused **only on the project (HomelyHub)**, without internship or personal details.
-You can copy this directly into your GitHub repository.
-
----
-
 ```markdown
 # 🏡 HomelyHub
 
