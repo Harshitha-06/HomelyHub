@@ -96,6 +96,6 @@ The project gave me hands-on experience in full-stack development using the MERN
 ## 🙌 Acknowledgement
 
 Developed by **Harshitha S**
-Final Year M.Tech Student, *Vellore Institute of Technology*
+Final Year M.Tech Student, *Vellore Institute of Technology*.
 Guided by **Webstack Academy** during MERN Stack Internship (Sept–Oct 2025)
 
